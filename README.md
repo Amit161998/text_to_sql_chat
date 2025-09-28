@@ -1,1 +1,6 @@
-# text_to_sql_chat
+The future of data interaction is here, and it's conversational. I'm excited to share a deep dive into a project that combines the natural language understanding of LLMs with the robust framework of LangChain and the incredible speed of the GROQ inference engine. We'll deconstruct a Python script that builds a fully functional chatbot capable of translating plain English questions into precise SQL queries and executing them in real-time. This isn't just a concept, it's a practical guide to building your own natural language interface for any SQL database. Check out the link to explore the code and see how these powerful technologies are revolutionizing data access. 
+
+hashtag#LangChain hashtag#LLM hashtag#Streamlit hashtag#Python hashtag#SQL hashtag#AI hashtag#Chatbot hashtag#GROQ hashtag#DataScience hashtag#Developer hashtag#GenAI hashtag#ArtificialIntelligence hashtag#MachineLearning hashtag#DataAnalytics hashtag#BigData hashtag#NLP hashtag#NaturalLanguageProcessing hashtag#Code hashtag#Programming hashtag#Tech hashtag#Innovation hashtag#KrishNaik
+
+
+https://www.linkedin.com/posts/shanamit16998_langchain-llm-streamlit-activity-7348382593769267200-g-th?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB59hNgB2L78yjJclhynWWh8nOLW33gmo0o
